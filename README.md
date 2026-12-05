@@ -259,8 +259,8 @@ Two walkthrough videos (one per notebook) explain the code and the user
 journey — what the analysis does, why each step exists, and how to read the
 results. Narration scripts are in `scripts/`.
 
-- Airbnb NYC walkthrough — TBD — to be added after recording
-- Melbourne temperatures walkthrough — TBD — to be added after recording
+- Airbnb NYC walkthrough — https://www.youtube.com/watch?v=vExnPiIhRxQ
+- Melbourne temperatures walkthrough — https://www.youtube.com/watch?v=OaWF9s-62hM
 
 ## Limitations
 
